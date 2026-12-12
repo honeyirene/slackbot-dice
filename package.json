@@ -1,0 +1,19 @@
+{
+  "name": "slackbot-dice",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Slack dice roller (/roll clone of idkclub/dicebot), attached to slack-hive",
+  "type": "module",
+  "engines": { "node": ">=23.6" },
+  "scripts": {
+    "start": "node src/main.ts",
+    "roll": "node src/cli/roll.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  }
+}

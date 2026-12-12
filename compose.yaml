@@ -1,0 +1,13 @@
+# OrbStack 배포용. 배포 이름 slackbot-dice → 컨테이너 combee-slackbot-dice-app-1
+# 비밀값은 배포 폴더 바깥의 ../secrets.env 에만 둔다: SLACK_SIGNING_SECRET (slack-hive 가 준 dice 서명 키)
+# 외부 공개: https://dice.largehoney.app → 127.0.0.1:3201 (Cloudflare Tunnel). slack-hive 가 /slack/events 로 POST 한다.
+services:
+  app:
+    build: .
+    image: combee-slackbot-dice:latest
+    restart: unless-stopped
+    env_file: ../secrets.env
+    environment:
+      PORT: "3000"
+    ports:
+      - "127.0.0.1:3201:3000"

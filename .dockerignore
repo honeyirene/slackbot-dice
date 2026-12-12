@@ -1,0 +1,9 @@
+node_modules
+.git
+test
+docs
+deploy
+scripts
+*.log
+.env
+secrets.env
