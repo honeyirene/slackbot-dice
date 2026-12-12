@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+
+# 비밀값은 저장소에 두지 않는다
+.env
+.env.*
+!.env.example
+secrets.env
