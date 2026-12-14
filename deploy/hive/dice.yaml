@@ -5,6 +5,9 @@ aliases: [주사위, roll]
 description: 주사위 굴리기 (2d6, 1d20+5, 4d6k3 …)
 usage: ["2d6", "1d20+5 for 공격", "2d20k1+3", "4d6k3 for 힘", "5d10!>7", help]
 endpoint: https://slackbot-dice.largehoney.app/slack/events
+# 공개 굴림은 chat.postMessage 로 올린다 (즉시 응답의 in_channel 글은 slack-hive 이름으로 보이므로)
+allowed_methods:
+  - chat.postMessage
 display:
   username: 주사위봇
   icon_emoji: ":game_die:"
