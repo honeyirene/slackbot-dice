@@ -43,7 +43,7 @@ npm run roll -- 5d10!>7
 받는 곳: `POST /slack/events` (경로는 상관없음, 모든 POST 를 슬래시 명령으로 처리). 이벤트·인터랙션은 쓰지 않는다.
 Web API 를 부르지 않으므로 봇 토큰은 필요 없다.
 
-배포(OrbStack): `compose.yaml` — 컨테이너 `combee-slackbot-dice-app-1`, `127.0.0.1:3201` → `https://dice.largehoney.app`.
+배포(OrbStack): `compose.yaml` — 컨테이너 `combee-slackbot-dice-app-1`, `127.0.0.1:3201` → `https://slackbot-dice.largehoney.app`.
 비밀값은 Mac 의 `~/projects/combee-deploy/slackbot-dice/secrets.env` (`scripts/dice-env-setup.sh` 가 작성).
 
 로그는 한 줄 JSON 으로 stdout 에 남긴다. 식과 결과는 남기지 않는다.

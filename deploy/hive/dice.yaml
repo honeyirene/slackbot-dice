@@ -4,7 +4,7 @@ name: dice
 aliases: [주사위, roll]
 description: 주사위 굴리기 (2d6, 1d20+5, 4d6k3 …)
 usage: ["2d6", "1d20+5 for 공격", "2d20k1+3", "4d6k3 for 힘", "5d10!>7", help]
-endpoint: https://dice.largehoney.app/slack/events
+endpoint: https://slackbot-dice.largehoney.app/slack/events
 display:
   username: 주사위봇
   icon_emoji: ":game_die:"
